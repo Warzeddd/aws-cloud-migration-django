@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+.directory
+.vscode/
+.idea/
+*.swp
+*.bak
+.env
+*.env
+secrets/
+credentials.json
+*.pem
+*.tfvars
+__pycache__/
+*.pyc
+.pytest_cache/

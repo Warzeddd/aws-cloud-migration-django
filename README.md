@@ -55,20 +55,4 @@ Pour garantir la viabilité économique de la migration, l'étude intègre une s
     ├── 05_deploiement_ecs_fargate.sh          # Commandes de build du cluster serverless et du service ECS
     └── 06_nettoyage_lab.sh                    # Procédure d'effacement rapide des ressources (Contrôle des coûts)
 ```
-## 4. Push final vers ton GitHub distant
 
-Exécute la séquence de commandes Git pour lier ton dépôt local à ton compte GitHub et pousser tes fichiers :
-```bash
-# Ajout de l'intégralité des fichiers respectant le .gitignore
-git add .
-
-# Enregistrement du commit initial (Signature technique de ton travail)
-git commit -m "feat: initial commit documentation and deployment scripts for AWS cloud migration"
-
-# Liaison avec ton dépôt distant GitHub (Remplace par l'URL de ton dépôt réel)
-git remote add origin https://github.com/ton-username/aws-cloud-migration-cirrus.git
-
-# Push du code vers la branche principale
-# -u : configure la branche distante comme branche de suivi par défaut pour les prochains 'git push'
-git push -u origin main
-```
